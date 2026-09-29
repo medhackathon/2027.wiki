@@ -1,0 +1,13 @@
+- Nicolas Bertin (A*STAR, Singapore)
+- Jakris Eu-ahsunthornwattana (Mahidol University, Thailand)
+- Vasanthan Jayakumar (Kitasato University, Japan)
+- Mayumi Kamada (Kitasato University, Japan)
+- Toshiaki Katayama (National Institute of Genetics, Japan)
+- Yosuke Kawai (National Institute of Genetics, Japan)
+- Surakameth Mahasirimongkol (Thailand National Science and Technology Development Agency, Thailand)
+- Pitiporn Noisagul (Chiang Mai University, Thailand)
+- Soichi Ogishima (Tohoku University, Japan)
+- Shuichi Kawashima (National Institute of Genetics, Japan)
+- Tazro Ohta (Chiba University, Japan)
+- Wasin Poncheewin (National Center for Genetic Engineering and Biotechnology, Thailand)
+
